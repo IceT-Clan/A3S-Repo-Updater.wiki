@@ -1,2 +1,2 @@
-# Welcome to the A3S-Repo-Updater wiki!
+# Welcome to the A3S Repository Updater wiki!
 ## [Documentation](Documentation)
