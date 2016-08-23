@@ -17,41 +17,7 @@ in XML Format:
 
 
 
-## Code
-### installer.py
---Code should never change--
-#### Arguments:
-    -h, --help      print help
-    none -> update
-    remove          delete all files (conf optional)
-    update          get latest from github
-    
-#### Functions
-    if args = none or args = update
-        goto update
-    if args = remove
-        goto remove
-    
-##### update()
-
-current_version is hardcoded to a3s-repo-updater.py -v or --version
-
-    if newest_version from github is newer then current_version
-        get latest build from github
-        replace old files with new ones except installer.py
-    quit
-
-##### remove()
-    ask user if he really wants to remove
-    if answer is yes
-        ask if user wants to keep configs
-        if answer is yes
-            remove all
-        else
-            remove all except configs
-    quit
-
-## a3s-repo-updater.py
+## a3s.py
 ### BrainStorm
     choose mods to update when updating
     
